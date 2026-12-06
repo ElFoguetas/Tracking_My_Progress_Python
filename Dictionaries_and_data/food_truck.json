@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Nifty Kimchi",
+        "cuisine": "Korean",
+        "rating": 4.6,
+        "price_range": "$$",
+        "has_vegan_option": true,
+        "accepts_credit_cards": true
+    },
+    {
+        "name": "Polish Plate",
+        "cuisine": "Polish",
+        "rating": 4.2,
+        "price_range": "$",
+        "has_vegan_option": true,
+        "accepts_credit_cards": true
+    },
+    {
+        "name": "Da Spot Grill",
+        "cuisine": "Hawaiian",
+        "rating": 4.8,
+        "price_range": "$$",
+        "has_vegan_option": true,
+        "accepts_credit_cards": true
+    },
+    {
+        "name": "Le Food Truck",
+        "cuisine": "French",
+        "rating": 4.4,
+        "price_range": "$$$",
+        "has_vegan_option": true,
+        "accepts_credit_cards": true
+    },
+    {
+        "name": "Robo Taco",
+        "cuisine": "Mexican",
+        "rating": 4.9,
+        "price_range": "$",
+        "has_vegan_option": true,
+        "accepts_credit_cards": true
+    }
+]
