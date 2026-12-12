@@ -64,7 +64,7 @@ state = sys.argv[1]
 
 parks = load_parks()
 matches = filter_by_state(parks, state)
-# step 3: if sys.argv length is more than 2, filter by activity
+# step 3: if sys.argv length is more than 2, filter by activity trying to
 if len(sys.argv) > 2:
      activity = sys.argv[2]
      matches = filter_by_activity(matches, activity)
